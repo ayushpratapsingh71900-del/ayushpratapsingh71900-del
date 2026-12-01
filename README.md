@@ -29,6 +29,7 @@ GitHub Repository: https://github.com/ayushpratapsingh71900-del/ayushpratapsingh
 ## Connect With Me
 
 - LinkedIn:(https://www.linkedin.com/in/ayush-pratap-singh-40b372431/)
+- Github: https://github.com/ayushpratapsingh71900-del
 - Email: ayushpratapsingh71900@gmail.com 
 
 <!--
