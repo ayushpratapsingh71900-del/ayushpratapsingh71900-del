@@ -1,48 +1,49 @@
-# Hi, I am Ayush Pratap Singh!
+# Hi, I'm Ayush Pratap Singh 👋
+
+**B.Tech Computer Science & Engineering Student**  
+K.R. Mangalam University, Gurugram, Haryana
 
 ## About Me
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram
-- Currently learning Python, Linux Shell Scripting, web dev and Git/GitHub etc.
-- Interested in AI/ML and Software Development
+- 🎓 First-year B.Tech CSE student
+- 🌱 Learning Python, Linux, Git/GitHub, web development, and problem-solving
+- 💡 Interested in software development and AI/ML
+- 🛠️ Building beginner-friendly projects and documenting my learning journey
 
 ## Technical Skills
 
-| Category | Technologies |
+| Category | Skills |
 |---|---|
-| Languages | Python (Beginner), Bash |
-| Tools | Git, GitHub, VS Code, Linux Terminal |
-| Concepts | File Handling, OOP, Markdown |
+| Programming | Python (Beginner) |
+| Web | HTML, CSS, JavaScript (Learning) |
+| Tools | Git, GitHub, VS Code |
+| Systems | Linux command line, Bash basics |
+| Concepts | OOP basics, file handling, Markdown, problem-solving |
 
 ## Featured Projects
 
-- CSE103 Lab – LAB 3
-- Git workflows, Python programming, and documentation
-
-GitHub Repository: https://github.com/ayushpratapsingh71900-del/ayushpratapsingh71900-del
+| Project | Description | Repository |
+|---|---|---|
+| CSE103 Lab 3 | Python practice, Git workflow, tests, and project documentation | [Open repository](https://github.com/ayushpratapsingh71900-del/CSE103-Lab-3) |
+| Developer Portfolio | Index of my semester work, labs, and learning progress | [Open repository](https://github.com/ayushpratapsingh71900-del/developer-portfolio) |
+| Learnify | Responsive online learning platform built with HTML and CSS | [Open repository](https://github.com/ayushpratapsingh71900-del/capstone-AS-lab4) |
 
 ## Currently Working On
 
-- Semester 1 lab projects
-- Improving Python programming and problem-solving skills
+- Strengthening Python fundamentals and problem-solving
+- Practising Linux commands, shell scripting, and Git
+- Improving HTML, CSS, and JavaScript
+- Building and documenting semester projects
+
+## Learning Roadmap
+
+- [x] Python fundamentals
+- [x] Git and GitHub basics
+- [ ] Data structures and algorithms
+- [ ] Object-oriented programming in depth
+- [ ] JavaScript and responsive web development
 
 ## Connect With Me
 
-- LinkedIn:(https://www.linkedin.com/in/ayush-pratap-singh-40b372431/)
-- Github: https://github.com/ayushpratapsingh71900-del
-- Email: ayushpratapsingh71900@gmail.com 
-
-<!--
-**ayushpratapsingh71900-del/ayushpratapsingh71900-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **GitHub:** [@ayushpratapsingh71900-del](https://github.com/ayushpratapsingh71900-del)
+- **LinkedIn:** [Ayush Pratap Singh](https://www.linkedin.com/in/ayush-pratap-singh-40b372431/)
